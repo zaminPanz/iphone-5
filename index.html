@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>citaydan gelen ipone 69</title>
+</head>
+
+<body>
+
+    <audio id="audio" src="beggin.mp3"></audio>
+
+
+    <div class="beden">
+        <div class="kecirme" onclick="toggleScreen()"></div>
+        <div class="ses">
+            <button class="pilus" onclick="changeVolume(10, true)"></button>
+            <button class="minus" onclick="changeVolume(10, false)"></button>
+        </div>
+        <div class="top">
+            <div class="kamera">
+                <div class="k1">
+                    <div class="k2">
+                        <div class="flash" id="flash"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="ekran">
+            <div id="blackScreen"></div>
+
+            <div id="lockscreen">
+                <div class="info">
+                    <div class="yazi">
+                        <h4>Enter password</h4>
+                    </div>
+                    <div class="pincodes">
+                        <div class="pincode" ></div>
+                        <div class="pincode"></div>
+                        <div class="pincode"></div>
+                        <div class="pincode"></div>
+                    </div>
+                </div>
+                <div class="code">
+
+                    <div class="buttons1">
+                        <div class="button1" onclick="pinCode(this.innerText)">1</div>
+                        <div class="button1" onclick="pinCode(this.innerText)">2</div>
+                        <div class="button1" onclick="pinCode(this.innerText)">3</div>
+                        <div class="button1" onclick="pinCode(this.innerText)">4</div>
+                        <div class="button1" onclick="pinCode(this.innerText)">5</div>
+                        <div class="button1" onclick="pinCode(this.innerText)">6</div>
+                        <div class="button1" onclick="pinCode(this.innerText)">7</div>
+                        <div class="button1" onclick="pinCode(this.innerText)">8</div>
+                        <div class="button1" onclick="pinCode(this.innerText)">9</div>
+
+                        <div></div>
+                        <div class="button1" onclick="pinCode(this.innerText)">0</div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <div class="buttons">
+            <div class="button"></div>
+        </div>
+
+        <button id="flash"></button>
+        <div id="volumeRange">
+            <input type="range" oninput="setVolume(this.value)" min="0" max="100">
+            <h2>0</h2>
+        </div>
+    </div>
+
+
+
+
+
+
+
+    <script src="js/main.js"></script>
+    <script src="js/lockScreen.js"></script>
+</body>
+
+</html>
